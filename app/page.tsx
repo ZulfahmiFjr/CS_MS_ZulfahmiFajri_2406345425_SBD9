@@ -1,65 +1,104 @@
-import Image from "next/image";
+import React from 'react';
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-gray-50 font-sans">
+      
+      {/* Navbar di atas */}
+      <nav className="bg-red-600 text-white p-4 shadow-md sticky top-0 z-50">
+        <div className="container mx-auto flex justify-between items-center">
+          <h1 className="text-2xl font-bold tracking-wider">BUKALAPAK</h1>
+          <div className="space-x-6 font-semibold hidden md:block">
+            <a href="#layanan" className="hover:text-gray-200">Layanan</a>
+            <a href="#promo" className="hover:text-gray-200">Promo</a>
+            <a href="#kontak" className="hover:text-gray-200">Kontak</a>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </nav>
+
+      {/* Bagian Paling Atas (Hero Section) */}
+      <section className="bg-red-500 text-white py-20 px-4">
+        <div className="container mx-auto text-center max-w-3xl">
+          <h2 className="text-5xl font-extrabold mb-6 leading-tight">Belanja Murah, Aman, dan Nyaman Cuma di Bukalapak</h2>
+          <p className="text-lg mb-8">Penuhi semua kebutuhan harianmu sampai investasi masa depan dengan harga paling jujur dan promo melimpah tiap harinyaa.</p>
+          <div className="space-x-4 flex justify-center">
+            <button className="bg-white text-red-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300">Mulai Belanja</button>
+            <button className="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-red-600 transition duration-300">Daftar Mitra</button>
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* Bagian Layanan / Kotak Kotak */}
+      <section id="layanan" className="py-20 px-4 container mx-auto">
+        <div className="text-center mb-12">
+          <h3 className="text-3xl font-bold text-gray-800">Kenapa Harus Bukalapak?</h3>
+          <p className="text-gray-500 mt-2">Banyak banget untungnyaa buat pembeli sama pelapak</p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 hover:shadow-xl transition">
+            <div className="text-4xl mb-4">🏪</div>
+            <h4 className="text-xl font-bold text-gray-800 mb-2">Mitra Bukalapak</h4>
+            <p className="text-gray-600">Punya warung? Gabungin aja jadi mitra biar jualan makin laris, bisa jualan pulsa, token listrik, sampe kirim uang dengan gampang.</p>
+          </div>
+          
+          <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 hover:shadow-xl transition">
+            <div className="text-4xl mb-4">🥇</div>
+            <h4 className="text-xl font-bold text-gray-800 mb-2">BukaEmas</h4>
+            <p className="text-gray-600">Mulai investasi masa depan kamu dengan nabung emas digital yang aman banget, bisa dicetak fisik juga kapan aja kamu mau.</p>
+          </div>
+          
+          <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 hover:shadow-xl transition">
+            <div className="text-4xl mb-4">🚚</div>
+            <h4 className="text-xl font-bold text-gray-800 mb-2">Bebas Ongkir</h4>
+            <p className="text-gray-600">Belanja puas tanpa pusing mikirin biaya kirim. Nikmatin gratis ongkir ke seluruh pelosok Indonesia tiap kali kamu checkout barang incaranmu.</p>
+          </div>
+
+        </div>
+      </section>
+
+      {/* Bagian Promo Spesial */}
+      <section id="promo" className="bg-red-50 py-16 px-4">
+        <div className="container mx-auto">
+          <div className="bg-red-600 rounded-2xl p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between shadow-2xl">
+            <div className="max-w-xl mb-6 md:mb-0">
+              <h3 className="text-3xl font-extrabold mb-4">Promo Waktu Indonesia Belanja!</h3>
+              <p className="text-lg">Dapetin cashback sampai 50% trus ada tambahan diskon gila gilaan khusus buat produk elektronik sama fashion minggu ini. Jangan sampe kehabisan.</p>
+            </div>
+            <div>
+              <button className="bg-yellow-400 text-gray-900 font-bold py-4 px-10 rounded-xl shadow-lg hover:bg-yellow-300 transition text-lg">Cek Promonyaa Sekarang</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Bagian Footer */}
+      <footer id="kontak" className="bg-gray-900 text-gray-400 py-12 px-4 text-center md:text-left">
+        <div className="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <h4 className="text-white text-xl font-bold mb-4">Bukalapak</h4>
+            <p className="mb-2">Gedung Metropolitan Tower Lantai 22</p>
+            <p className="mb-2">Jl. R.A. Kartini Kav. 14, Cilandak, Jakarta Selatan</p>
+            <p>DKI Jakarta 12430</p>
+          </div>
+          <div>
+            <h4 className="text-white text-xl font-bold mb-4">Layanan Pelanggan</h4>
+            <p className="mb-2">Bantuan 24/7 di BukaBantuan</p>
+            <p className="mb-2">Email: cs@bukalapak.com</p>
+            <p>Telepon: 021-5081-3333</p>
+          </div>
+          <div>
+            <h4 className="text-white text-xl font-bold mb-4">Ikuti Kami</h4>
+            <p className="mb-2">Instagram: @bukalapak</p>
+            <p className="mb-2">Twitter: @bukalapak</p>
+            <p>Facebook: Bukalapak</p>
+          </div>
+        </div>
+        <div className="mt-12 border-t border-gray-700 pt-6 text-center">
+          <p>&copy; 2026 PT Bukalapak.com Tbk. All rights reserved.</p>
+        </div>
+      </footer>
+
     </div>
   );
 }
